@@ -1,0 +1,82 @@
+[
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Foundations: Logic and Proofs",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Basic Structures: Sets, Functions, Sequences, Sums, and Matrices",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Algorithms",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Number Theory and Cryptography",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Induction and Recursion",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Counting",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Discrete Probability",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Advanced Counting Techniques",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Relations",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Graphs",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Trees",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Boolean Algebra",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Modeling Computation",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/appendix-1.md",
+    "title": "Appendix 1 · Axioms for real numbers and positive integers",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-2.md",
+    "title": "Appendix 2 · Exponential and logarithmic functions",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-3.md",
+    "title": "Appendix 3 · Pseudocode",
+    "part": "Appendices"
+  }
+]
